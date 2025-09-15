@@ -1,0 +1,13 @@
+{
+  "name": "yt-api",
+  "version": "1.0.0",
+  "main": "api/search.js",
+  "scripts": {
+    "start": "node api/search.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "yt-dlp-exec": "^1.0.0"
+  },
+  "type": "module"
+}
